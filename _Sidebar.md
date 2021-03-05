@@ -1,0 +1,114 @@
+PERTINENT INFORMATION.
+1. What kind of information sources are to be searched?
+You tube videos
+Journals
+Books
+Online sites
+Local shops
+2.What are existing solutions to the problem?
+There are very few such existing solutions for paper punching machine.
+There are few paper punching machines which work manually rather than automatic.
+One such existing solution is DIE AND PUNCH machine which needs human force to punch the required papers.
+Automatic paper punching machines available in market are expensive.
+3.Have you gone through DIY projects?
+Nevon projects.
+BE projects.
+You tube.
+Irjert organization.
+Ijcrt organization.
+Ijser organization.
+Mechanical projects.
+eroletech.
+Google.
+Research gate.
+4.What all components and subcomponents are needed for paper punching machine?
+DC Motor.
+Rotating shaft.
+Chain sprockets.
+Connecting rod.
+Geneva wheel.
+Supporting frame.
+Joints and fixtures.
+Screws.
+IR Sensor.
+Aurdino.
+Indexing wheel.
+Papers.
+5. Make sure that the information you collect are recent enough.
+Sl no.	Components or Parts Used	Mechanisms or Working Principle observed	Links
+1.	DC Motor(Electonics)	The basic working principle of the DC motor is that whenever a current carrying conductor places in the magnetic field, it experiences a mechanical force.	WORKING PRINCIPLE OF DC MOTOTR
+2.	IR Sensor(Electronics)	When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor defines.	WORKING OF IR SENSOR
+3.	Arduino	Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.	WORKING OF AURDINO
+4.	Chain Sprocket(Mechanical)	A chain is used to connect two sprockets. One sprocket is the driver sprocket. The other sprocket is the driven sprocket. Motion and force can be transmitted via the chain from one sprocket to another, therefore from one shaft to another. Chains that are used to transmit motion and force from one sprocket to another are called power transmission chains.	Chain Sprocket Mechanism
+5.	Rotating Shaft(Mechanical)	A shaft is a rotating machine element, usually circular in cross section, which is used to transmit power from one part to another, or from a machine which produces power to a machine which absorbs power.	Rotating shaft mechanism
+6.	Connecting Rod(Mechanical)	The primary function of a connecting rod is to create a link between the piston and crankshaft so as to transmit power.	Connecting Rod Mechanism
+7.	Geneva Wheel(Mechanical)	Geneva mechanism, also called Geneva Stop, one of the most commonly used devices for producing intermittent rotary motion, characterized by alternate periods of motion and rest with no reversal in direction.	Geneva wheel mechanism
+6. What direct solutions are available for the need statement given for you? List all those solutions with images and brief description with proper citation.
+There are many punching machines available in the market for office purpose. And are very costly. Click on the link below to know the cost of existing punching machine available in the market.
+
+COST OF PUNCHING MACHINE AVIALABLE IN MARKET
+
+7. Observe in local market, online market, and various labs of collage and in and around your locality. To find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations for each such observation give brief description with images.
+*Punching machine(Die and punch)
+
+punching machine
+
+This tool is used to punch the paper which is fixed to punching machine. Punching is a separating technique, mainly used to process holes into flat materials like paper, plastic film or sheet metals. Normally, the punching equipment consists of two tool parts – one support for the punches and one for the dies. While the punches enter the dies, the material is being shear cut.
+
+*Geneva mechanism
+geneva mecahnism
+
+Geneva mechanism, also called Geneva Stop, one of the most commonly used devices for producing intermittent rotary motion, characterized by alternate periods of motion and rest with no reversal in direction. It is also used for indexing (i.e., rotating a shaft through a prescribed angle).
+
+*DC Motor
+motor
+
+Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are currently used in propulsion of electric vehicles, elevator and hoists, and in drives for steel rolling mills.
+
+*Rollers
+rollers
+
+Rollers are widely used components that serve the simple yet surprisingly diverse functions of facilitating and processing material and product movements in manufacturing and/or industrial settings.
+
+*Chains
+chains
+
+Chain and sprocket drives are used to perform three basic functions: transmitting power, conveying materials, and for timing purposes. Chain and sprocket drives are used to transmit power from one component to another. Specifically, they transfer speed and torque through the use of a linked chain and sprockets.
+
+8.Calculate the cost estimation for the existing solution?
+SL.NO	PARTS NAME	PARTS COST
+1.	Geneva wheel	1000-
+2.	Chain sprocket	700-
+3.	IR sensor	200-
+4.	Rollers	500-
+5.	Punching machine	100-
+6.	Paper holder	200-
+7.	DC motor	500-
+8.	LED's	50-
+9.	Buzzer	100-
+10.	Plywood	1000-
+11.	Small sprocket wheel	400_
+12.	Connecting Rods	500-
+TOTAL		5150
+SOURCE:https://ijcrt.org/papers/IJCRT2006466.pdf https://www.youtube.com/watch?v=XrFcj-R22zo&feature=youtu.be
+
+ Pages 10
+Find a Page…
+Home
+0. NEED STATEMENT
+1. PROBLEM DEFINITION
+2. CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
+3. PUGH CHART
+4. PERTINENT INFORMATION
+5.BILL OF MATERIALS
+6. CIRCUIT DIAGRAM
+7.FLOW CHART
+8.SUBSYSTEMS INTERACTION
+Clone this wiki locally
+https://github.com/D-division-2020-2021-odd/Repo-08.wiki.git
+© 2021 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Docs
